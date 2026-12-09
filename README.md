@@ -98,11 +98,12 @@ Play with me...!
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1286 | 1215 | 696 |
+| Current | 1286 | 1207 | 696 |
 | Best | 1295 | 1227 | 1015 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **qwertyou1346** | andrewbochkarew1 | resigned ❌ | 9/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6r1/1p1k1p1q/p3b3/3p4/8/1P6/P4PPP/3RR1K1 w - - 0 23">Link</a> | Blitz |
 | khani_Ali | **qwertyou1346** | win 🥇 | 19/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/1p3ppp/4p3/p3P3/3n3P/6P1/2r2P2/4K3 w - a6 0 34">Link</a> | Daily |
 | **qwertyou1346** | ravi1110 | resigned ❌ | 16/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/1k5r/1pp1R2p/p2n1np1/5p2/P2R4/1PP2P1P/1K6 w - - 2 36">Link</a> | Blitz |
 | **qwertyou1346** | khani_Ali | resigned ❌ | 12/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/8/6p1/6P1/5k2/2K5 w - - 2 57">Link</a> | Daily |
@@ -112,7 +113,6 @@ Play with me...!
 | JJ_CLOCK | **qwertyou1346** | checkmated ❌ | 27/10/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r3r/1Qk2p2/p2Np1qp/4P3/4PPp1/6P1/PPP2KP1/R1B4R b - - 0 27">Link</a> | Blitz |
 | wiongchi | **qwertyou1346** | win 🥇 | 26/10/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1k4nr/1pp1b2p/8/1N2PK2/1P3p2/2Pr3P/P4PP1/R5NR w - - 0 20">Link</a> | Daily |
 | **qwertyou1346** | TheSGchessAccount | win 🥇 | 25/10/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/K5pP/2P2k2/1P3p1P/8/4Q3 b - - 0 49">Link</a> | Blitz |
-| wiongchi | **qwertyou1346** | win 🥇 | 25/10/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr4/ppp4Q/2q1p1p1/8/6P1/P3B2P/1PP2n2/2K4R w - - 0 22">Link</a> | Daily |
 
 <!--END_SECTION:chessStats-->
 
