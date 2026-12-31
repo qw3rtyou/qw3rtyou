@@ -98,11 +98,12 @@ Play with me...!
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1286 | 1198 | 696 |
+| Current | 1286 | 1189 | 696 |
 | Best | 1295 | 1227 | 1015 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| otokonokuso | **qwertyou1346** | resigned ❌ | 31/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr4/p2n1p2/1pp2p1B/4p3/8/PR4P1/6K1/3B1R2 b - - 0 28">Link</a> | Blitz |
 | mandoopark | **qwertyou1346** | win 🥇 | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3k4/1p5p/5Np1/8/8/8/1q6/r2K4 w - - 12 46">Link</a> | Daily |
 | Ajay_Thaiya | **qwertyou1346** | resigned ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rk1/5ppp/2p5/3pP1Q1/4p3/2P5/P5PP/R1K4R b - - 0 22">Link</a> | Blitz |
 | **qwertyou1346** | andrewbochkarew1 | resigned ❌ | 9/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6r1/1p1k1p1q/p3b3/3p4/8/1P6/P4PPP/3RR1K1 w - - 0 23">Link</a> | Blitz |
@@ -112,7 +113,6 @@ Play with me...!
 | **qwertyou1346** | tigri02 | win 🥇 | 9/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5Q2/k7/1Q6/P7/8/8/5P2/6K1 b - - 2 63">Link</a> | Blitz |
 | alexuuu77 | **qwertyou1346** | win 🥇 | 1/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/8/8/6kp/8/5r1K w - - 4 83">Link</a> | Blitz |
 | **qwertyou1346** | Sunnyebrp | win 🥇 | 1/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/1p1k1p1p/3p2b1/3r4/8/P1B2P2/1P3KPP/2R1R3 b - - 0 32">Link</a> | Blitz |
-| JJ_CLOCK | **qwertyou1346** | checkmated ❌ | 27/10/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r3r/1Qk2p2/p2Np1qp/4P3/4PPp1/6P1/PPP2KP1/R1B4R b - - 0 27">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 
